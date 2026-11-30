@@ -1,0 +1,18 @@
+# Create a webhook in your Discord #mc-chat channel and paste its URL below.
+# Keep this URL private. Anyone with it can post to that channel.
+webhook-url: "PASTE_DISCORD_WEBHOOK_URL_HERE"
+
+# Your Discord channel ID for reference: 1560561036225028171
+# This plugin sends Minecraft chat to Discord only.
+# It does NOT read Discord messages and does NOT send them into Minecraft.
+
+chat:
+  enabled: true
+  # Player head image shown beside the message in Discord.
+  show-player-skin: true
+  # Adds a small server label before the player's name.
+  server-label: "EXAM SMP"
+  # Avoid accidental @everyone / role mentions from in-game chat.
+  disable-mentions: true
+  # Max Discord message length is 2000 characters.
+  max-message-length: 1800

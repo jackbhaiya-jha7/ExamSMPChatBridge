@@ -1,0 +1,6 @@
+name: ExamSMPChatBridge
+version: 1.0.0
+main: com.examsmp.chatbridge.ExamSMPChatBridge
+api-version: '1.21'
+author: EXAM SMP
+description: Sends Paper Minecraft chat to a Discord webhook with player skin avatars.
